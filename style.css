@@ -1,0 +1,117 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: rgb(49, 49, 41);
+}
+
+.app {
+  width: 90%;
+  max-width: 600px;
+  margin: 100px auto 0;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 0.7rem;
+}
+.app h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1rem;
+  border-bottom: 0.2rem solid black;
+}
+.app .quiz {
+  padding: 1rem;
+}
+.app .quiz h3 {
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 1rem;
+}
+.app .quiz #answers-button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.app .quiz #answers-button button {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 0.7rem;
+  border: 1px solid #222;
+  background-color: #fff;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.app .quiz #answers-button button:hover:not([disabled]) {
+  background-color: black;
+  color: white;
+}
+.app .quiz #answers-button button:disabled {
+  cursor: no-drop;
+}
+.app .quiz #next-btn {
+  width: 150px;
+  padding: 1rem 2rem;
+  background-color: #001e4d;
+  border: none;
+  font-size: 1rem;
+  color: white;
+  margin: 20px auto 0;
+  border-radius: 0.5rem;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin-top: 40px;
+    padding: 0.8rem;
+  }
+  .app h1 {
+    font-size: 1.5rem;
+    padding: 0.8rem;
+  }
+  .quiz h3 {
+    font-size: 1.2rem;
+  }
+  #answers-button button {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+  #next-btn {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+}
+@media (max-width: 768px) {
+  .app {
+    margin-top: 60px;
+  }
+  .app h1 {
+    font-size: 1.7rem;
+  }
+  .quiz h3 {
+    font-size: 1.4rem;
+  }
+}
+@media (min-width: 800px) {
+  .app {
+    width: 100%;
+    max-width: 700px;
+  }
+}/*# sourceMappingURL=style.css.map */
